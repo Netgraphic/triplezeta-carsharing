@@ -1,0 +1,243 @@
+@import "variables";
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: $tzcolor3;
+  color: #fff;
+  font-size: 14px;
+}
+
+.login-page {
+  background: $tzcolor3 url("../images/login-background.jpg") 0 -70px no-repeat;
+  background-size: cover;
+}
+
+.material-input {
+  position: relative;
+  margin-bottom: 1.5rem;
+
+  input {
+    width: 100%;
+    padding: 10px 0;
+    border: none;
+    border-bottom: 2px solid #ccc;
+    background: transparent;
+    font-size: 16px;
+    outline: none;
+  }
+
+  label {
+    position: absolute;
+    top: 10px;
+    left: 0;
+    color: #999;
+    font-size: 16px;
+    pointer-events: none;
+    transition: 0.2s ease all;
+  }
+
+  input:focus ~ label,
+  input:not(:placeholder-shown) ~ label {
+    top: -12px;
+    font-size: 12px;
+    color: $tzcolor1;
+  }
+
+  .underline {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 2px;
+    width: 0%;
+    background-color: $tzcolor1;
+    transition: width 0.3s ease;
+  }
+
+  input:focus ~ .underline {
+    width: 100%;
+  }
+}
+
+.login-box {
+  a {
+    color: $tzcolor2;
+  }
+}
+
+h1 {
+  color: $tzcolor4 !important;
+}
+
+.nav-item {
+  font-size: 16px;
+
+  .active {
+    font-weight: 600;
+    color: $tzcolor4 !important;
+  }
+}
+
+.navbar-toggler-icon {
+  background-image: none;
+}
+
+.btn:disabled {
+  pointer-events: initial;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: $tzcolor1;
+  border-color: $tzcolor1;
+
+  &:hover {
+    background-color: $tzcolor2;
+    border-color: $tzcolor2;
+  }
+}
+
+.btn-secondary {
+  background-color: $tzcolor2;
+  border-color: $tzcolor2;
+
+  &:hover {
+    background-color: $tzcolor1;
+    border-color: $tzcolor1;
+  }
+}
+
+.btn-check:checked + .btn {
+  background-color: $tzcolor2;
+  border-color: $tzcolor2;
+
+  &:hover {
+    color: #fff !important;
+  }
+}
+
+.btn-check + .btn:hover {
+  color: $tzcolor2 !important;
+}
+
+.btn-check:checked {
+  color: #fff !important;
+}
+
+.btn-outline-primary {
+  border-color: $tzcolor2 !important;
+  color: $tzcolor2;
+}
+
+.text-bg-success {
+  background-color: $tzcolor5 !important;
+}
+
+.text-bg-danger {
+  background-color: $tzcolor6 !important;
+}
+
+.text-bg-warning {
+  background-color: $tzcolor7 !important;
+}
+
+table thead tr th {
+  background-color: #d6dae6 !important;
+}
+
+table.dataTable {
+  border-bottom: 2px solid #fff;
+  padding-bottom: 10px;
+}
+
+td.highlight {
+  background-color: $tzcolor1 !important;
+  color: #fff;
+}
+
+td.highlight input[type="checkbox"] {
+  background-color: $tzcolor3 !important;
+}
+
+.active > .page-link {
+  background: transparent;
+  color: $tzcolor4 !important;
+}
+
+.page-link {
+  border: none;
+  border-radius: 0 !important;
+  background: transparent;
+  color: #fff !important;
+  font-size: 14px;
+  box-shadow: none !important;
+
+  &:hover,
+  &:focus {
+    background: $tzcolor1;
+  }
+}
+
+.disabled > .page-link {
+  background: transparent;
+  color: #666 !important;
+}
+
+div.dataTables_wrapper div.dataTables_length select {
+  border-radius: 0;
+}
+
+div.dataTables_wrapper div.dataTables_filter input {
+  border-radius: 0;
+  background: transparent;
+  border-top: 0;
+  border-left: 0;
+  border-right: 0;
+  border-bottom-color: #fff;
+  border-bottom-width: 2px;
+  color: #fff;
+  box-shadow: none;
+
+  &::placeholder {
+    color: #fff;
+  }
+}
+
+.modal-title {
+  color: $tzcolor2;
+}
+
+.swal2-popup {
+  border-radius: 0;
+}
+
+.form-switch .form-check-input {
+  cursor: pointer;
+  width: 3.5em;
+  height: 1.8em;
+
+  &:checked {
+    background-color: $tzcolor2;
+    border-color: $tzcolor2;
+  }
+}
+
+.dataTables_processing {
+  width: 105% !important;
+  transform: translate(-42.2%, -3%);
+  background: $tzcolor3;
+  font-size: 1.2rem;
+  border: none;
+  border-radius: 0;
+  text-align: center;
+  z-index: 1;
+
+  .spinner-border {
+    width: 2rem;
+    height: 2rem;
+    margin-top: 35px;
+  }
+
+  div:last-child div {
+    display: none;
+  }
+}
